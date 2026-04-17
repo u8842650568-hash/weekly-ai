@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+package-lock.json
+apps/server/node_modules/
+apps/forent/node_modules/
+
+# Build output
+apps/server/dist/
+apps/forent/dist/
+
+# Environment files (contain secrets)
+apps/server/.env
+
+# IDE / Editor
+.trae/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite temp
+apps/forent/.vite/
+apps/forent/.vite-temp/
+
+# Logs
+*.log
+logs/
+
+# PM2
+.pm2/

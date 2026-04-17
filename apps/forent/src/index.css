@@ -1,0 +1,76 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --app-bg: #f6f7fb;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --surface: #ffffff;
+  --surface2: #f8fafc;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --danger: #dc2626;
+  --topbar-bg: #0f172a;
+  --topbar-fg: #ffffff;
+  --pill-bg: rgba(255, 255, 255, 0.12);
+  --sidebar-bg: #fbfcfe;
+  --sidebar-border: #e5e7eb;
+  --shadow: 0 1rem 3.75rem rgba(2, 6, 23, 0.08);
+  --code-bg: #0f172a;
+  --code-fg: #e2e8f0;
+
+  color-scheme: light;
+  color: var(--text);
+  background-color: var(--app-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[data-theme='dark'] {
+  --app-bg: #050814;
+  --text: #e2e8f0;
+  --muted: rgba(148, 163, 184, 0.92);
+  --surface: #0b1220;
+  --surface2: #0f172a;
+  --border: rgba(148, 163, 184, 0.16);
+  --primary: #3b82f6;
+  --danger: #ef4444;
+  --topbar-bg: #050814;
+  --topbar-fg: #e2e8f0;
+  --pill-bg: rgba(148, 163, 184, 0.18);
+  --sidebar-bg: #070c18;
+  --sidebar-border: rgba(148, 163, 184, 0.14);
+  --shadow: 0 1.125rem 4.375rem rgba(0, 0, 0, 0.55);
+  --code-bg: #030712;
+  --code-fg: #e5e7eb;
+
+  color-scheme: dark;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--primary);
+}
+
+body {
+  margin: 0;
+  min-width: 20rem;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

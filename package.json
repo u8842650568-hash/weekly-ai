@@ -1,0 +1,22 @@
+{
+  "name": "weekly-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "周报AI - 前后端一键启动",
+  "scripts": {
+    "install:all": "npm ci --prefix apps/server && npm ci --prefix apps/forent",
+    "build:server": "npm run build --prefix apps/server",
+    "build:forent": "npm run build --prefix apps/forent",
+    "build": "npm run build:server && npm run build:forent",
+    "dev:server": "npm run dev --prefix apps/server",
+    "dev:forent": "npm run dev --prefix apps/forent",
+    "dev": "concurrently -n \"server,forent\" -c \"blue,green\" \"npm run dev:server\" \"npm run dev:forent\"",
+    "start:server": "npm run start --prefix apps/server",
+    "start:forent": "npm run preview --prefix apps/forent",
+    "start": "concurrently -n \"server,forent\" -c \"blue,green\" \"npm run start:server\" \"npm run start:forent\"",
+    "init:db": "powershell -ExecutionPolicy Bypass -File ./scripts/init_db.ps1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
